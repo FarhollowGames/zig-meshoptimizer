@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: mlugg/setup-zig@v2
         with:
-          version: 0.17.0
+          version: 0.17.1
       - name: Formatting
         run: zig fmt --check build.zig src test bench
       - name: Oracle, suite and unit tests (ReleaseSafe)
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: mlugg/setup-zig@v2
         with:
-          version: 0.17.0
+          version: 0.17.1
       - name: QEMU user mode
         run: sudo apt-get update && sudo apt-get install -y qemu-user
       - name: NEON paths against the original built for aarch64, under QEMU

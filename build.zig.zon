@@ -1,8 +1,8 @@
 .{
     .name = .meshoptimizer,
-    .version = "0.1.4",
+    .version = "0.1.5",
     .fingerprint = 0x93978b822977bfc5, // Changing this has security and trust implications.
-    .minimum_zig_version = "0.17.0",
+    .minimum_zig_version = "0.17.1",
     .dependencies = .{
         // The original C++, built only by the tests and the benchmark as the
         // oracle the port is checked against; never part of the package.

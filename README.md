@@ -1,6 +1,6 @@
 # zig-meshoptimizer
 
-Ported from meshoptimizer 1.3 (`f0a684f`) · Zig 0.17.0 · [status](STATUS.md)
+Ported from meshoptimizer 1.3 (`f0a684f`) · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -37,10 +37,10 @@ standard library, and links no libc or libc++. The original is listed under
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-meshoptimizer#v0.1.4
+zig fetch --save git+https://github.com/farhollowgames/zig-meshoptimizer#v0.1.5
 ```
 
-`v0.1.4` is the latest release. The package needs Zig 0.17.0.
+`v0.1.5` is the latest release. The package needs Zig 0.17.1.
 
 In `build.zig`:
 
